@@ -1,0 +1,8 @@
+04-Jun-2026 22:00:04.895 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+04-Jun-2026 22:00:04.895 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+04-Jun-2026 22:00:04.896 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@f91da5e')
+04-Jun-2026 22:12:44.241 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+04-Jun-2026 22:12:44.241 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+04-Jun-2026 22:12:52.753 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+04-Jun-2026 22:12:52.754 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+04-Jun-2026 22:12:52.757 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@4edef76c')

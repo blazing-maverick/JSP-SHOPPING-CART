@@ -1,0 +1,107 @@
+04-Jun-2026 22:00:00.455 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.18
+04-Jun-2026 22:00:00.459 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 5 2024 14:39:40 UTC
+04-Jun-2026 22:00:00.463 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.18.0
+04-Jun-2026 22:00:00.463 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+04-Jun-2026 22:00:00.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.8.0-1052-azure
+04-Jun-2026 22:00:00.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+04-Jun-2026 22:00:00.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/local/sdkman/candidates/java/25.0.2-ms
+04-Jun-2026 22:00:00.465 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+10-LTS
+04-Jun-2026 22:00:00.465 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+04-Jun-2026 22:00:00.465 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18
+04-Jun-2026 22:00:00.466 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18
+04-Jun-2026 22:00:00.646 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/conf/logging.properties
+04-Jun-2026 22:00:00.647 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+04-Jun-2026 22:00:00.647 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+04-Jun-2026 22:00:00.647 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+04-Jun-2026 22:00:00.647 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+04-Jun-2026 22:00:00.649 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+04-Jun-2026 22:00:00.649 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+04-Jun-2026 22:00:00.649 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+04-Jun-2026 22:00:00.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+04-Jun-2026 22:00:00.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+04-Jun-2026 22:00:00.651 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18
+04-Jun-2026 22:00:00.651 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18
+04-Jun-2026 22:00:00.651 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/temp
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/lib/tomcat-jni.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+04-Jun-2026 22:00:00.658 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+04-Jun-2026 22:00:01.527 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+04-Jun-2026 22:00:01.559 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1328] milliseconds
+04-Jun-2026 22:00:01.613 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+04-Jun-2026 22:00:01.614 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.18]
+04-Jun-2026 22:00:01.715 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/jsp-shopping-cart.war]
+04-Jun-2026 22:00:04.443 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+04-Jun-2026 22:00:04.508 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/jsp-shopping-cart.war] has finished in [2,789] ms
+04-Jun-2026 22:00:04.509 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/ROOT]
+04-Jun-2026 22:00:04.534 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/ROOT] has finished in [25] ms
+04-Jun-2026 22:00:04.535 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/host-manager]
+04-Jun-2026 22:00:04.580 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/host-manager] has finished in [45] ms
+04-Jun-2026 22:00:04.581 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/examples]
+04-Jun-2026 22:00:04.903 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/examples] has finished in [321] ms
+04-Jun-2026 22:00:04.903 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/docs]
+04-Jun-2026 22:00:04.922 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/docs] has finished in [19] ms
+04-Jun-2026 22:00:04.923 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/manager]
+04-Jun-2026 22:00:04.946 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/manager] has finished in [22] ms
+04-Jun-2026 22:00:04.951 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+04-Jun-2026 22:00:04.972 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3410] milliseconds
+04-Jun-2026 22:11:05.573 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/jsp-shopping-cart]
+04-Jun-2026 22:12:15.614 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/jsp-shopping-cart.war]
+04-Jun-2026 22:12:16.048 INFO [Catalina-utility-1] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+04-Jun-2026 22:12:16.058 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/jsp-shopping-cart.war] has finished in [444] ms
+04-Jun-2026 22:12:44.223 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+04-Jun-2026 22:12:44.224 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+04-Jun-2026 22:12:44.230 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+04-Jun-2026 22:12:44.292 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+04-Jun-2026 22:12:44.305 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+04-Jun-2026 22:12:50.683 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.18
+04-Jun-2026 22:12:50.688 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 5 2024 14:39:40 UTC
+04-Jun-2026 22:12:50.688 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.18.0
+04-Jun-2026 22:12:50.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+04-Jun-2026 22:12:50.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.8.0-1052-azure
+04-Jun-2026 22:12:50.689 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+04-Jun-2026 22:12:50.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/local/sdkman/candidates/java/25.0.2-ms
+04-Jun-2026 22:12:50.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.2+10-LTS
+04-Jun-2026 22:12:50.690 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Microsoft
+04-Jun-2026 22:12:50.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18
+04-Jun-2026 22:12:50.691 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18
+04-Jun-2026 22:12:50.701 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/conf/logging.properties
+04-Jun-2026 22:12:50.702 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+04-Jun-2026 22:12:50.702 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+04-Jun-2026 22:12:50.703 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+04-Jun-2026 22:12:50.703 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+04-Jun-2026 22:12:50.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+04-Jun-2026 22:12:50.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+04-Jun-2026 22:12:50.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+04-Jun-2026 22:12:50.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+04-Jun-2026 22:12:50.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+04-Jun-2026 22:12:50.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18
+04-Jun-2026 22:12:50.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18
+04-Jun-2026 22:12:50.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/temp
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/lib/tomcat-jni.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+04-Jun-2026 22:12:50.712 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+04-Jun-2026 22:12:51.245 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+04-Jun-2026 22:12:51.276 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [791] milliseconds
+04-Jun-2026 22:12:51.333 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+04-Jun-2026 22:12:51.333 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.18]
+04-Jun-2026 22:12:51.369 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/jsp-shopping-cart.war]
+04-Jun-2026 22:12:52.288 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+04-Jun-2026 22:12:52.392 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/jsp-shopping-cart.war] has finished in [1,016] ms
+04-Jun-2026 22:12:52.393 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/ROOT]
+04-Jun-2026 22:12:52.415 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/ROOT] has finished in [21] ms
+04-Jun-2026 22:12:52.415 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/host-manager]
+04-Jun-2026 22:12:52.457 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/host-manager] has finished in [42] ms
+04-Jun-2026 22:12:52.458 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/examples]
+04-Jun-2026 22:12:52.766 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/examples] has finished in [307] ms
+04-Jun-2026 22:12:52.766 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/docs]
+04-Jun-2026 22:12:52.793 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/docs] has finished in [27] ms
+04-Jun-2026 22:12:52.795 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/manager]
+04-Jun-2026 22:12:52.844 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/workspaces/JSP-SHOPPING-CART/apache-tomcat-10.1.18/webapps/manager] has finished in [49] ms
+04-Jun-2026 22:12:52.858 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+04-Jun-2026 22:12:52.882 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1602] milliseconds
